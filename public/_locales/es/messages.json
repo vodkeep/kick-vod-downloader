@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Descargador de VOD para Kick"
+  },
+  "extDescription": {
+    "message": "Guarda VOD y clips de Kick como un solo MP4 completo, listo para ver y editar. Todo ocurre en tu navegador."
+  },
+  "download": {
+    "message": "Descargar"
+  },
+  "loading": {
+    "message": "Cargando los datos del video…"
+  },
+  "retry": {
+    "message": "Reintentar"
+  },
+  "untitled": {
+    "message": "Sin título"
+  },
+  "duration": {
+    "message": "Duración: $1"
+  },
+  "clip": {
+    "message": "Clip"
+  },
+  "live": {
+    "message": "EN VIVO"
+  },
+  "liveNotice": {
+    "message": "Esta transmisión sigue en vivo. La descarga incluirá todo hasta el momento en que presiones Guardar."
+  },
+  "expiresInDays": {
+    "message": "Vence en $1 días"
+  },
+  "expiresInOneDay": {
+    "message": "Vence en 1 día"
+  },
+  "expiresSoon": {
+    "message": "Vence en menos de un día"
+  },
+  "expiresUnknown": {
+    "message": "Fecha de vencimiento desconocida. Kick suele borrar los VOD entre 7 y 30 días después"
+  },
+  "quality": {
+    "message": "Calidad"
+  },
+  "originalQuality": {
+    "message": "Original"
+  },
+  "approxSize": {
+    "message": "aprox. $1"
+  },
+  "timeRange": {
+    "message": "Intervalo"
+  },
+  "rangeStart": {
+    "message": "Inicio"
+  },
+  "rangeEnd": {
+    "message": "Fin"
+  },
+  "rangeReset": {
+    "message": "Video completo"
+  },
+  "rangeInvalid": {
+    "message": "Usa el formato 1:23:45 y un fin posterior al inicio."
+  },
+  "rangeActual": {
+    "message": "Se guardará de $1 a $2 ($3). Los cortes se ajustan al segmento más cercano, unos 10 segundos."
+  },
+  "format": {
+    "message": "Formato"
+  },
+  "formatMp4": {
+    "message": "Ideal para ver y editar"
+  },
+  "formatTs": {
+    "message": "Transmisión original, sin convertir"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "saveHint": {
+    "message": "Mantén esta pestaña abierta y evita que la computadora se suspenda hasta que termine la descarga."
+  },
+  "statusRunning": {
+    "message": "Descargando"
+  },
+  "statusWaiting": {
+    "message": "Esperando la red o el servidor de Kick. La descarga seguirá sola cuando respondan."
+  },
+  "statusPaused": {
+    "message": "En pausa"
+  },
+  "statusPausedError": {
+    "message": "En pausa: no se pudo descargar una parte del video ($1). No se perdió nada. Presiona Reanudar para intentarlo de nuevo."
+  },
+  "statusFinishing": {
+    "message": "Finalizando el archivo. Los archivos grandes pueden tardar un minuto…"
+  },
+  "statusDone": {
+    "message": "Guardado: $1"
+  },
+  "statusDoneClip": {
+    "message": "Tu navegador está guardando $1. Consulta el progreso en su lista de descargas."
+  },
+  "skippedNotice": {
+    "message": "Se omitieron $1 segmentos dañados. La imagen se congela ahí y el resto sigue sincronizado."
+  },
+  "speed": {
+    "message": "Velocidad"
+  },
+  "remaining": {
+    "message": "Tiempo restante"
+  },
+  "downloaded": {
+    "message": "Descargado"
+  },
+  "pause": {
+    "message": "Pausar"
+  },
+  "resume": {
+    "message": "Reanudar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "cancelConfirm": {
+    "message": "¿Cancelar esta descarga? Se borrará el archivo parcial."
+  },
+  "finishEarly": {
+    "message": "Guardar lo descargado hasta ahora"
+  },
+  "startOver": {
+    "message": "Descargar otra vez"
+  },
+  "errorNotFound": {
+    "message": "Este video ya no existe en Kick. Puede haber vencido o sido eliminado."
+  },
+  "errorSubOnly": {
+    "message": "Este VOD es solo para suscriptores. No se puede descargar."
+  },
+  "errorNetwork": {
+    "message": "No se pudo conectar con Kick. Revisa tu conexión e inténtalo de nuevo."
+  },
+  "errorUnexpected": {
+    "message": "Kick cambió algo y esta extensión necesita una actualización."
+  },
+  "errorDiskFull": {
+    "message": "No hay espacio suficiente en el disco. Libera espacio o elige una calidad menor."
+  },
+  "errorGeneric": {
+    "message": "La descarga falló. Inténtalo de nuevo. (Error: $1)"
+  },
+  "errorNoTarget": {
+    "message": "Abre un VOD o un clip en kick.com y presiona el botón Descargar."
+  },
+  "openDownloader": {
+    "message": "Abrir descargador"
+  },
+  "activeDownloads": {
+    "message": "Descargas en curso"
+  },
+  "preparing": {
+    "message": "Preparando…"
+  },
+  "statusPausedUnreadable": {
+    "message": "En pausa: varios segmentos seguidos están dañados y se omitieron. Reanuda para seguir después de ellos o guarda lo descargado hasta ahora."
+  },
+  "reasonConnection": {
+    "message": "la conexión falla repetidamente"
+  },
+  "reasonNotVideo": {
+    "message": "el servidor no devolvió video"
+  },
+  "errorUnreadable": {
+    "message": "No se pudieron leer los datos del video. Prueba otra calidad o guárdalo como TS."
+  },
+  "toggleTheme": {
+    "message": "Cambiar entre tema oscuro y claro"
+  },
+  "popupReady": {
+    "message": "Listo"
+  },
+  "popupActive": {
+    "message": "Activas: $1"
+  },
+  "popupLocked": {
+    "message": "Bloqueado"
+  },
+  "statusWaitingShort": {
+    "message": "En espera"
+  },
+  "vodkeepLive": {
+    "message": "Graba transmisiones en vivo y su chat automáticamente con VodKeep"
+  },
+  "vodkeepExpiring": {
+    "message": "Graba las próximas transmisiones automáticamente con VodKeep"
+  },
+  "vodkeepNotFound": {
+    "message": "Guarda las próximas transmisiones automáticamente antes de que Kick las borre"
+  },
+  "vodkeepDone": {
+    "message": "Graba la próxima transmisión en vivo con VodKeep"
+  }
+}

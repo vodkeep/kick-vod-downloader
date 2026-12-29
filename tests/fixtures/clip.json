@@ -1,0 +1,37 @@
+{
+    "data": {
+        "category": {
+            "id": 15,
+            "name": "Just Chatting",
+            "slug": "just-chatting"
+        },
+        "channel": {
+            "id": 668,
+            "is_live": true,
+            "is_verified": true,
+            "profile_picture": "https://files.kick.com/images/user/676/profile_image/conversion/931b4e8f-5445-427c-bd82-b473530390cc-medium.webp",
+            "slug": "xqc",
+            "username": "xQc"
+        },
+        "created_at": "2026-12-27T13:17:10.598942Z",
+        "creator": {
+            "id": 26251153,
+            "slug": "juicelvr",
+            "username": "JuiceLvr"
+        },
+        "duration": 28,
+        "id": "clip_01MAVT9ZKB8JFTNKVZZSMMWFMA",
+        "is_mature": true,
+        "playback_url": "https://clips.kick.com/clips/aa/clip_01MAVT9ZKB8JFTNKVZZSMMWFMA/master.m3u8",
+        "started_at": "2026-12-27T05:09:43Z",
+        "thumbnail_url": "https://clips.kick.com/clips/aa/clip_01MAVT9ZKB8JFTNKVZZSMMWFMA/thumbnail.webp",
+        "title": "Ai can't decipher what xQc is saying ",
+        "video": {
+            "id": "01a2b494-36f0-74d4-bf6b-2214af12c764",
+            "offset": 22243,
+            "title": "👁️ LIVE 👁️ IMPORTANT LIVE 👁️ CLICK 👁️ VIDEO 👁️ REACT 👁️ THEN SLOP MAKING 👁️ WE MUST DELIVER A PRODUCT 👁️ HELP ME PLEASE 👁️ LOCK IN"
+        },
+        "views_count": 68
+    },
+    "message": "success"
+}

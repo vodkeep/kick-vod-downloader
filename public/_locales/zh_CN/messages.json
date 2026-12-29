@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Kick 回放下载器"
+  },
+  "extDescription": {
+    "message": "把 Kick 回放和片段保存成一个完整的 MP4，直接播放、直接剪辑。全部在浏览器本地完成。"
+  },
+  "download": {
+    "message": "下载"
+  },
+  "loading": {
+    "message": "正在读取视频信息…"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "untitled": {
+    "message": "无标题"
+  },
+  "duration": {
+    "message": "时长：$1"
+  },
+  "clip": {
+    "message": "片段"
+  },
+  "live": {
+    "message": "直播中"
+  },
+  "liveNotice": {
+    "message": "这场直播还没结束，只能下载到点击保存那一刻为止的内容。"
+  },
+  "expiresInDays": {
+    "message": "还有 $1 天过期"
+  },
+  "expiresInOneDay": {
+    "message": "还有 1 天过期"
+  },
+  "expiresSoon": {
+    "message": "不到 1 天就过期"
+  },
+  "expiresUnknown": {
+    "message": "过期时间未知，Kick 通常在 7 到 30 天后删除回放"
+  },
+  "quality": {
+    "message": "画质"
+  },
+  "originalQuality": {
+    "message": "原始画质"
+  },
+  "approxSize": {
+    "message": "约 $1"
+  },
+  "timeRange": {
+    "message": "时间段"
+  },
+  "rangeStart": {
+    "message": "开始"
+  },
+  "rangeEnd": {
+    "message": "结束"
+  },
+  "rangeReset": {
+    "message": "整个视频"
+  },
+  "rangeInvalid": {
+    "message": "请按 1:23:45 的格式填写，并且结束要晚于开始。"
+  },
+  "rangeActual": {
+    "message": "将保存 $1 到 $2（共 $3）。截取点会对齐到最近的分片，误差约 10 秒。"
+  },
+  "format": {
+    "message": "格式"
+  },
+  "formatMp4": {
+    "message": "适合播放和剪辑"
+  },
+  "formatTs": {
+    "message": "原始码流，不做转换"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saveHint": {
+    "message": "下载完成前，请保持此标签页打开，并避免电脑睡眠。"
+  },
+  "statusRunning": {
+    "message": "下载中"
+  },
+  "statusWaiting": {
+    "message": "正在等待网络或 Kick 服务器恢复，之后会自动继续。"
+  },
+  "statusPaused": {
+    "message": "已暂停"
+  },
+  "statusPausedError": {
+    "message": "已暂停：其中一段视频下载失败（$1）。已下载的内容都还在，点击继续可以重试。"
+  },
+  "statusFinishing": {
+    "message": "正在完成文件，大文件可能需要一分钟…"
+  },
+  "statusDone": {
+    "message": "已保存：$1"
+  },
+  "statusDoneClip": {
+    "message": "已交给浏览器保存：$1，进度请看浏览器的下载列表。"
+  },
+  "skippedNotice": {
+    "message": "跳过了 $1 个损坏的分片。这些位置画面会停住，其余部分音画仍然同步。"
+  },
+  "speed": {
+    "message": "速度"
+  },
+  "remaining": {
+    "message": "剩余时间"
+  },
+  "downloaded": {
+    "message": "已下载"
+  },
+  "pause": {
+    "message": "暂停"
+  },
+  "resume": {
+    "message": "继续"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "cancelConfirm": {
+    "message": "取消这次下载？未完成的文件会被删除。"
+  },
+  "finishEarly": {
+    "message": "保存已下载的部分"
+  },
+  "startOver": {
+    "message": "再次下载"
+  },
+  "errorNotFound": {
+    "message": "Kick 上已经没有这个视频，可能已过期或被删除。"
+  },
+  "errorSubOnly": {
+    "message": "这是订阅专属回放，暂不支持下载。"
+  },
+  "errorNetwork": {
+    "message": "连不上 Kick，请检查网络后重试。"
+  },
+  "errorUnexpected": {
+    "message": "Kick 的接口有变动，插件需要更新后才能使用。"
+  },
+  "errorDiskFull": {
+    "message": "磁盘空间不足，请清理空间或选择较低的画质。"
+  },
+  "errorGeneric": {
+    "message": "下载失败，请重试。（错误：$1）"
+  },
+  "errorNoTarget": {
+    "message": "请在 kick.com 打开一个回放或片段，再点击页面上的下载按钮。"
+  },
+  "openDownloader": {
+    "message": "打开下载"
+  },
+  "activeDownloads": {
+    "message": "进行中的任务"
+  },
+  "preparing": {
+    "message": "准备中…"
+  },
+  "statusPausedUnreadable": {
+    "message": "已暂停：连续多个分片损坏，已跳过。可以继续下载后面的内容，或保存已下载的部分。"
+  },
+  "reasonConnection": {
+    "message": "连接反复失败"
+  },
+  "reasonNotVideo": {
+    "message": "服务器返回的不是视频"
+  },
+  "errorUnreadable": {
+    "message": "无法解析视频数据，可以换一档画质，或改存 TS 格式。"
+  },
+  "toggleTheme": {
+    "message": "切换深色 / 浅色主题"
+  },
+  "popupReady": {
+    "message": "就绪"
+  },
+  "popupActive": {
+    "message": "$1 个进行中"
+  },
+  "popupLocked": {
+    "message": "已锁定"
+  },
+  "statusWaitingShort": {
+    "message": "等待中"
+  },
+  "vodkeepLive": {
+    "message": "用 VodKeep 自动录制直播和聊天"
+  },
+  "vodkeepExpiring": {
+    "message": "用 VodKeep 自动录制以后的直播"
+  },
+  "vodkeepNotFound": {
+    "message": "在 Kick 删除之前，自动保存以后的直播"
+  },
+  "vodkeepDone": {
+    "message": "下一场直播，用 VodKeep 边播边录"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "VOD Downloader for Kick"
+  },
+  "extDescription": {
+    "message": "Save Kick VODs and clips as one complete MP4 that plays and edits cleanly. Everything runs in your browser."
+  },
+  "download": {
+    "message": "Download"
+  },
+  "loading": {
+    "message": "Loading video details…"
+  },
+  "retry": {
+    "message": "Try again"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "duration": {
+    "message": "Length: $1"
+  },
+  "clip": {
+    "message": "Clip"
+  },
+  "live": {
+    "message": "LIVE"
+  },
+  "liveNotice": {
+    "message": "This stream is still live. The download will include everything up to the moment you press Save."
+  },
+  "expiresInDays": {
+    "message": "Expires in $1 days"
+  },
+  "expiresInOneDay": {
+    "message": "Expires in 1 day"
+  },
+  "expiresSoon": {
+    "message": "Expires in less than a day"
+  },
+  "expiresUnknown": {
+    "message": "Expiry date unknown. Kick usually deletes VODs after 7 to 30 days"
+  },
+  "quality": {
+    "message": "Quality"
+  },
+  "originalQuality": {
+    "message": "Original"
+  },
+  "approxSize": {
+    "message": "about $1"
+  },
+  "timeRange": {
+    "message": "Time range"
+  },
+  "rangeStart": {
+    "message": "Start"
+  },
+  "rangeEnd": {
+    "message": "End"
+  },
+  "rangeReset": {
+    "message": "Whole video"
+  },
+  "rangeInvalid": {
+    "message": "Enter times like 1:23:45, with the end after the start."
+  },
+  "rangeActual": {
+    "message": "Will save $1 to $2 ($3). Cuts land on the nearest segment, about 10 seconds."
+  },
+  "format": {
+    "message": "Format"
+  },
+  "formatMp4": {
+    "message": "Best for playback and editing"
+  },
+  "formatTs": {
+    "message": "Original stream, not converted"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saveHint": {
+    "message": "Keep this tab open and your computer awake until the download finishes."
+  },
+  "statusRunning": {
+    "message": "Downloading"
+  },
+  "statusWaiting": {
+    "message": "Waiting for the network or Kick's server. The download continues on its own once they respond."
+  },
+  "statusPaused": {
+    "message": "Paused"
+  },
+  "statusPausedError": {
+    "message": "Paused: part of the video could not be downloaded ($1). Nothing is lost. Press Resume to try again."
+  },
+  "statusFinishing": {
+    "message": "Finishing the file. Large files can take a minute…"
+  },
+  "statusDone": {
+    "message": "Saved: $1"
+  },
+  "statusDoneClip": {
+    "message": "Your browser is saving $1. Check its download list for progress."
+  },
+  "skippedNotice": {
+    "message": "$1 damaged segments were skipped. The picture freezes there, and the rest stays in sync."
+  },
+  "speed": {
+    "message": "Speed"
+  },
+  "remaining": {
+    "message": "Time left"
+  },
+  "downloaded": {
+    "message": "Downloaded"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "cancelConfirm": {
+    "message": "Cancel this download? The partial file will be deleted."
+  },
+  "finishEarly": {
+    "message": "Save what is downloaded so far"
+  },
+  "startOver": {
+    "message": "Download again"
+  },
+  "errorNotFound": {
+    "message": "This video no longer exists on Kick. It may have expired or been deleted."
+  },
+  "errorSubOnly": {
+    "message": "This is a subscriber-only VOD. Downloading it is not supported."
+  },
+  "errorNetwork": {
+    "message": "Could not reach Kick. Check your connection and try again."
+  },
+  "errorUnexpected": {
+    "message": "Kick changed something and this extension needs an update."
+  },
+  "errorDiskFull": {
+    "message": "Not enough disk space to save the file. Free up space or choose a lower quality."
+  },
+  "errorGeneric": {
+    "message": "The download failed. Try again. (Error: $1)"
+  },
+  "errorNoTarget": {
+    "message": "Open a VOD or clip on kick.com and press the Download button there."
+  },
+  "openDownloader": {
+    "message": "Open downloader"
+  },
+  "activeDownloads": {
+    "message": "Downloads in progress"
+  },
+  "preparing": {
+    "message": "Preparing…"
+  },
+  "statusPausedUnreadable": {
+    "message": "Paused: several segments in a row are damaged and were skipped. Resume to continue after them, or save what is downloaded so far."
+  },
+  "reasonConnection": {
+    "message": "the connection keeps failing"
+  },
+  "reasonNotVideo": {
+    "message": "the server did not return video"
+  },
+  "errorUnreadable": {
+    "message": "The video data could not be read. Try another quality, or save it as TS."
+  },
+  "toggleTheme": {
+    "message": "Switch between dark and light theme"
+  },
+  "popupReady": {
+    "message": "Ready"
+  },
+  "popupActive": {
+    "message": "$1 active"
+  },
+  "popupLocked": {
+    "message": "Locked"
+  },
+  "statusWaitingShort": {
+    "message": "Waiting"
+  },
+  "vodkeepLive": {
+    "message": "Auto-record live streams & chat with VodKeep"
+  },
+  "vodkeepExpiring": {
+    "message": "Record future streams automatically with VodKeep"
+  },
+  "vodkeepNotFound": {
+    "message": "Save future streams automatically before Kick deletes them"
+  },
+  "vodkeepDone": {
+    "message": "Record the next stream as it airs with VodKeep"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "playback_url": {
+    "dvr": "https://stream.kick.com/3c81249a5ce0/ivs/v1/196233775518/HI3SOyCkV16f/2026/12/27/18/31/WhPmECGmZKji/media/hls/byte-range-multivariant.m3u8",
+    "imasdk": "",
+    "live": "https://fa723fc1b171.us-west-2.playback.live-video.net/api/video/v1/us-west-2.196233775518.channel.HI3SOyCkV16f.m3u8?token=REDACTED",
+    "thumbnail": "https://stream.kick.com/3c81249a5ce0/ivs/v1/196233775518/HI3SOyCkV16f/2026/12/27/18/31/WhPmECGmZKji/media/thumbnails/thumbnail-sheet-{index}.webp",
+    "video_aspect": "",
+    "vod": "https://web.kick.com/api/v1/stream/manifest.m3u8?init=REDACTED",
+    "vod_session": "https://web.kick.com/api/v1/stream/vod_session?init=REDACTED"
+  },
+  "video_session": {
+    "auto_ads_enabled": false,
+    "captions_enabled": true,
+    "creator_id": "669746",
+    "video_aspect": "",
+    "video_cdn": "cloudfront",
+    "video_channel_tier": "standard",
+    "video_content_type": "Just Chatting",
+    "video_duration": 0,
+    "video_encoding_variant": "H264",
+    "video_encryption_type": "NONE",
+    "video_id": "01a2b8c5-d2b0-7859-8b35-4b37ea3485b9",
+    "video_language_code": "es",
+    "video_origin": "s3",
+    "video_series": "Westcol",
+    "video_stream_monetised": "",
+    "video_stream_status": "live",
+    "video_title": "SE NOS FUE DICIEMBRE MUCHACHOS"
+  }
+}

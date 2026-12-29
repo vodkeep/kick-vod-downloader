@@ -1,0 +1,35 @@
+{
+  "name": "kick-vod-downloader",
+  "description": "Free, open-source Chrome & Edge extension to download Kick VODs and clips as clean 1080p60 MP4 files — trim time range, zero backend, 100% local in-browser remux.",
+  "version": "0.2.0",
+  "license": "MIT",
+  "homepage": "https://www.vodkeep.com/en/tools/kick-vod-downloader/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vodkeep/kick-vod-downloader.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "smoke": "tsx scripts/smoke.ts",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@wxt-dev/module-vue": "^1.0.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "vue-tsc": "^2.2.0",
+    "wxt": "^0.20.6"
+  },
+  "packageManager": "pnpm@10.32.1+sha512.a706938f0e89ac1456b6563eab4edf1d1faf3368d1191fc5c59790e96dc918e4456ab2e67d613de1043d2e8c81f87303e6b40d4ffeca9df15ef1ad567348f2be"
+}

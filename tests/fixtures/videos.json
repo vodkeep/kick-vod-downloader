@@ -1,0 +1,87 @@
+{
+  "data": [
+    {
+      "caption_language_codes": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "pl",
+        "pt",
+        "th",
+        "zh"
+      ],
+      "category": {
+        "id": 15,
+        "name": "Just Chatting",
+        "slug": "just-chatting"
+      },
+      "channel": {
+        "id": 668,
+        "slug": "xqc",
+        "username": "xQc"
+      },
+      "duration": 32659,
+      "end_time": "2026-12-27T08:03:50Z",
+      "id": "01a2b494-36f0-74d4-bf6b-2214af12c764",
+      "is_live": false,
+      "is_mature": true,
+      "language": "en",
+      "original_expires_at": "2027-01-25T22:59:02Z",
+      "recording_url": "",
+      "start_time": "2026-12-26T22:59:02Z",
+      "status": "public",
+      "thumbnail": {
+        "frame_ms": 16345000,
+        "src": "https://web.kick.com/api/v1/videos/01a2b494-36f0-74d4-bf6b-2214af12c764/thumbnails/16345000.jpeg?cwt=REDACTED",
+        "srcSet": ""
+      },
+      "tier": "unverified",
+      "title": "👁️ LIVE 👁️ IMPORTANT LIVE 👁️ CLICK 👁️ VIDEO 👁️ REACT 👁️ THEN SLOP MAKING 👁️ WE MUST DELIVER A PRODUCT 👁️ HELP ME PLEASE 👁️ LOCK IN",
+      "viewer_count": 92133
+    },
+    {
+      "caption_language_codes": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "pl",
+        "pt",
+        "th",
+        "zh"
+      ],
+      "category": {
+        "id": 15,
+        "name": "Just Chatting",
+        "slug": "just-chatting"
+      },
+      "channel": {
+        "id": 668,
+        "slug": "xqc",
+        "username": "xQc"
+      },
+      "duration": 37608,
+      "end_time": "2026-12-25T06:39:58Z",
+      "id": "01a2a9ae-30d8-7bfe-9e4f-46316d8a934e",
+      "is_live": false,
+      "is_mature": true,
+      "language": "en",
+      "original_expires_at": "2027-01-23T20:11:35Z",
+      "recording_url": "",
+      "start_time": "2026-12-24T20:11:35Z",
+      "status": "public",
+      "thumbnail": {
+        "frame_ms": 18804000,
+        "src": "https://web.kick.com/api/v1/videos/01a2a9ae-30d8-7bfe-9e4f-46316d8a934e/thumbnails/18804000.jpeg?cwt=REDACTED",
+        "srcSet": ""
+      },
+      "tier": "unverified",
+      "title": "🎅LIVE🎅DRAMA🎅NEWS🎅CLICK🎅VIBEDEV HERE🎅LOCK IN🎅MAKING THE GAMES🎅COME TO LIFE🎅ROAD TO FINISHED PRODUCT🎅COOL🎅GET MAD AT ME🎅",
+      "viewer_count": 147492
+    }
+  ],
+  "message": "Success"
+}
