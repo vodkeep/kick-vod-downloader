@@ -10,7 +10,8 @@ A free, open-source MV3 browser extension to download public Kick VODs and clips
 
 - **No Install (Online Web Tool):** Paste any public Kick VOD or clip link at [vodkeep.com/en/tools/kick-vod-downloader](https://www.vodkeep.com/en/tools/kick-vod-downloader/?utm_source=github&utm_medium=readme&utm_campaign=kick_vod_downloader_oss).
 - **Microsoft Edge (`v0.2.0` Live):** Install from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gakkfjicbecealonpnjlnefdofadjcjn).
-- **Chrome / Brave / Arc (Manual Load):** The Chrome Web Store submission is currently in review. In the meantime, download `kick-vod-downloader-0.2.0-chrome.zip` from [GitHub Releases](https://github.com/vodkeep/kick-vod-downloader/releases/latest), unzip it, open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked** pointing to the unzipped folder.
+- **Chrome / Brave / Arc (`v0.2.0` Live):** Install from [Chrome Web Store](https://chromewebstore.google.com/detail/vod-downloader-for-kick/fjcpobckiedlnpamhhnmgfknekhfgccn).
+- **Manual Load (`.zip`):** Download `kick-vod-downloader-0.2.0-chrome.zip` from [GitHub Releases](https://github.com/vodkeep/kick-vod-downloader/releases/latest), unzip it, open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked** pointing to the unzipped folder.
 - **Build from Source** (Node 20+, pnpm 10+, Chrome/Edge 116+):
 
 ```bash
